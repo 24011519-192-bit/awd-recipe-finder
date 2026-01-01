@@ -214,7 +214,13 @@ function Home() {
     }
   };
 
-  const isLoggedIn = !!localStorage.getItem("authToken");
+ const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+useEffect(() => {
+  const token = localStorage.getItem("authToken");
+  setIsLoggedIn(!!token);
+}, []);
+
 
   return (
     <div className="home-page">
