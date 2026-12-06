@@ -159,7 +159,7 @@ function Home() {
       );
       const data = await res.json();
       setSearchResults(data.meals || []);
-      
+
       if (data.meals && data.meals.length === 0) {
         setError("No recipes found. Try a different search term.");
       } else {
@@ -183,7 +183,7 @@ function Home() {
   // Add to favourites (same as Dashboard)
   const handleAddToFavourites = async (item) => {
     const token = localStorage.getItem("authToken");
-    
+
     if (!token) {
       if (window.confirm("You need to login to add favourites. Go to login page?")) {
         router.push("/login");
@@ -214,13 +214,12 @@ function Home() {
     }
   };
 
- const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
 
-useEffect(() => {
-  const token = localStorage.getItem("authToken");
-  setIsLoggedIn(!!token);
-}, []);
-
+  useEffect(() => {
+    const token = localStorage.getItem("authToken");
+    setIsLoggedIn(!!token);
+  }, []);
 
   return (
     <div className="home-page">
@@ -251,96 +250,7 @@ useEffect(() => {
         </div>
       </section>
 
-      {/* STATS SECTION */}
-      <section className="stats-section">
-        <div className="stats-container">
-          <div className="stat-item">
-            <div className="stat-icon">🍽️</div>
-            <div className="stat-number">1000+</div>
-            <div className="stat-label">Recipes</div>
-          </div>
-          <div className="stat-item">
-            <div className="stat-icon">🌍</div>
-            <div className="stat-number">50+</div>
-            <div className="stat-label">Countries</div>
-          </div>
-          <div className="stat-item">
-            <div className="stat-icon">👨‍🍳</div>
-            <div className="stat-number">24/7</div>
-            <div className="stat-label">Available</div>
-          </div>
-          <div className="stat-item">
-            <div className="stat-icon">❤️</div>
-            <div className="stat-number">Free</div>
-            <div className="stat-label">Forever</div>
-          </div>
-        </div>
-      </section>
-
-      {/* CATEGORIES SECTION */}
-      {categories.length > 0 && (
-        <section className="categories-section">
-          <h2>Popular Categories</h2>
-          <div className="categories-grid">
-            {categories.slice(0, 8).map((category) => (
-              <div
-                key={category.idCategory}
-                className="category-card"
-                onClick={() => loadRecipesByCategory(category.strCategory)}
-                style={{ cursor: "pointer" }}
-              >
-                <img
-                  src={category.strCategoryThumb}
-                  alt={category.strCategory}
-                  className="category-image"
-                />
-                <h3>{category.strCategory}</h3>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-
-        {/* FEATURED TODAY & TOP INGREDIENTS */}
-        <section className="featured-today-section">
-          <div className="featured-today-grid">
-            <div className="recipe-of-day card-glow">
-              <h2>Recipe of the Day</h2>
-              {recipeOfDay ? (
-                <div>
-                  <img src={recipeOfDay.strMealThumb} alt={recipeOfDay.strMeal} className="rod-image" />
-                  <h3>{recipeOfDay.strMeal}</h3>
-                  {recipeOfDay.strCategory && <div className="meta">{recipeOfDay.strCategory}</div>}
-                  <p className="short-instructions">{(recipeOfDay.strInstructions || "").slice(0, 160)}{(recipeOfDay.strInstructions || "").length > 160 ? '...' : ''}</p>
-                  <div style={{ display: 'flex', gap: '8px', marginTop: '8px' }}>
-                    <button className="btn-primary" onClick={() => setViewingRecipe(recipeOfDay)}>View</button>
-                    <button className="btn-secondary" onClick={() => handleAddToFavourites(recipeOfDay)}>❤️ Save</button>
-                  </div>
-                </div>
-              ) : (
-                <p>Loading today's pick...</p>
-              )}
-            </div>
-
-            <div className="top-ingredients card">
-              <h3>Top Ingredients</h3>
-              <p className="muted">Tap any ingredient to see related recipes</p>
-              <div className="ingredients-list">
-                {topIngredients.length > 0 ? (
-                  topIngredients.map((ing) => (
-                    <button key={ing} className="ingredient-chip" onClick={() => filterByIngredient(ing)}>
-                      {ing}
-                    </button>
-                  ))
-                ) : (
-                  <p className="muted">No ingredients available yet.</p>
-                )}
-              </div>
-            </div>
-          </div>
-        </section>
-
-      {/* SEARCH RESULTS */}
+      {/* SEARCH RESULTS (moved here, right under the search box) */}
       {searchResults.length > 0 && (
         <section className="search-results-section">
           <h2>Search Results ({searchResults.length} recipes found)</h2>
@@ -396,6 +306,95 @@ useEffect(() => {
         </section>
       )}
 
+      {/* STATS SECTION */}
+      <section className="stats-section">
+        <div className="stats-container">
+          <div className="stat-item">
+            <div className="stat-icon">🍽️</div>
+            <div className="stat-number">1000+</div>
+            <div className="stat-label">Recipes</div>
+          </div>
+          <div className="stat-item">
+            <div className="stat-icon">🌍</div>
+            <div className="stat-number">50+</div>
+            <div className="stat-label">Countries</div>
+          </div>
+          <div className="stat-item">
+            <div className="stat-icon">👨‍🍳</div>
+            <div className="stat-number">24/7</div>
+            <div className="stat-label">Available</div>
+          </div>
+          <div className="stat-item">
+            <div className="stat-icon">❤️</div>
+            <div className="stat-number">Free</div>
+            <div className="stat-label">Forever</div>
+          </div>
+        </div>
+      </section>
+
+      {/* CATEGORIES SECTION */}
+      {categories.length > 0 && (
+        <section className="categories-section">
+          <h2>Popular Categories</h2>
+          <div className="categories-grid">
+            {categories.slice(0, 8).map((category) => (
+              <div
+                key={category.idCategory}
+                className="category-card"
+                onClick={() => loadRecipesByCategory(category.strCategory)}
+                style={{ cursor: "pointer" }}
+              >
+                <img
+                  src={category.strCategoryThumb}
+                  alt={category.strCategory}
+                  className="category-image"
+                />
+                <h3>{category.strCategory}</h3>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* FEATURED TODAY & TOP INGREDIENTS */}
+      <section className="featured-today-section">
+        <div className="featured-today-grid">
+          <div className="recipe-of-day card-glow">
+            <h2>Recipe of the Day</h2>
+            {recipeOfDay ? (
+              <div>
+                <img src={recipeOfDay.strMealThumb} alt={recipeOfDay.strMeal} className="rod-image" />
+                <h3>{recipeOfDay.strMeal}</h3>
+                {recipeOfDay.strCategory && <div className="meta">{recipeOfDay.strCategory}</div>}
+                <p className="short-instructions">{(recipeOfDay.strInstructions || "").slice(0, 160)}{(recipeOfDay.strInstructions || "").length > 160 ? '...' : ''}</p>
+                <div style={{ display: 'flex', gap: '8px', marginTop: '8px' }}>
+                  <button className="btn-primary" onClick={() => setViewingRecipe(recipeOfDay)}>View</button>
+                  <button className="btn-secondary" onClick={() => handleAddToFavourites(recipeOfDay)}>❤️ Save</button>
+                </div>
+              </div>
+            ) : (
+              <p>Loading today's pick...</p>
+            )}
+          </div>
+
+          <div className="top-ingredients card">
+            <h3>Top Ingredients</h3>
+            <p className="muted">Tap any ingredient to see related recipes</p>
+            <div className="ingredients-list">
+              {topIngredients.length > 0 ? (
+                topIngredients.map((ing) => (
+                  <button key={ing} className="ingredient-chip" onClick={() => filterByIngredient(ing)}>
+                    {ing}
+                  </button>
+                ))
+              ) : (
+                <p className="muted">No ingredients available yet.</p>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FEATURED RECIPES */}
       {/* {searchResults.length === 0 && (
         <section className="featured">
@@ -413,7 +412,7 @@ useEffect(() => {
               </button>
             )}
           </div>
-          
+
           {loadingFeatured ? (
             <div className="loading-state">
               <p>Loading delicious recipes... 🍳</p>
