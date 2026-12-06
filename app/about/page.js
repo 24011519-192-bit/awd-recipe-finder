@@ -3,25 +3,22 @@ import Link from "next/link";
 const AboutUs = () => {
   const team = [
     {
-      name: "Sarah Khan",
-      role: "Founder & Recipe Curator",
+      name: "Muhammad Hassam",
+      role: "Developer",
       desc:
-        "Sarah loves exploring cuisines around the world. She started RecipeFinder to make cooking simple, smart, and joyful for everyone.",
-      img: "https://randomuser.me/api/portraits/women/44.jpg",
+        "Hassam worked on the CookNest frontend, from the recipe search to the pages and the overall design.",
     },
     {
-      name: "Ali Raza",
-      role: "Lead Developer",
+      name: "Muhammad Talha",
+      role: "Developer",
       desc:
-        "Ali built the core of our RecipeFinder app using MERN stack. He ensures smooth backend logic and seamless user experience.",
-      img: "https://randomuser.me/api/portraits/men/46.jpg",
+        "Talha helped build and test CookNest, making sure every page works smoothly for users.",
     },
     {
-      name: "Maria Ahmed",
-      role: "Nutrition Expert",
+      name: "Muhammad Daud",
+      role: "Developer",
       desc:
-        "Maria focuses on nutrition insights. She ensures every recipe comes with healthy and balanced nutrition values.",
-      img: "https://randomuser.me/api/portraits/women/68.jpg",
+        "Daud helped shape CookNest, working on features and making the app easy to use.",
     },
   ];
 
@@ -30,7 +27,7 @@ const AboutUs = () => {
       {/* Hero Section */}
       <section className="hero">
         <h1 style={{ fontSize: "48px", fontWeight: "bold" }}>
-          About RecipeFinder 🍲
+          About CookNest 🍲
         </h1>
         <p style={{ maxWidth: "700px", margin: "20px auto", fontSize: "20px" }}>
           Discover, Cook, and Enjoy. Our goal is to help you find the perfect recipe for every occasion —
@@ -42,8 +39,9 @@ const AboutUs = () => {
       <section style={{ padding: "60px 20px", textAlign: "center" }}>
         <h2 style={{ color: "#e67e22" }}>Our Story</h2>
         <p style={{ maxWidth: "800px", margin: "20px auto", fontSize: "18px", lineHeight: "1.8" }}>
-          RecipeFinder began as a small project during a university hackathon.
-          We noticed how difficult it was for people to decide what to cook with limited ingredients at home.
+          CookNest started as a university project for our Advanced Web Technologies course.
+          We wanted to build something useful: an app that helps people quickly find
+          what to cook, using recipes from around the world.
           <br /><br />
           Our vision is simple: <strong>make cooking stress-free and fun for everyone</strong>.
         </p>
@@ -60,20 +58,20 @@ const AboutUs = () => {
         }}
       >
         <h2 style={{ color: "#e67e22", marginBottom: "30px" }}>
-          How RecipeFinder Works
+          How CookNest Works
         </h2>
 
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "30px" }}>
           {[
             {
               img: "https://images.unsplash.com/photo-1589302168068-964664d93dc0",
-              title: "1️⃣ Enter Ingredients",
-              desc: "Tell us what ingredients you have.",
+              title: "1️⃣ Search a Recipe",
+              desc: "Type a dish or ingredient you like.",
             },
             {
               img: "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
               title: "2️⃣ Explore Recipes",
-              desc: "We show creative recipes instantly.",
+              desc: "We show tasty recipes instantly.",
             },
             {
               img: "https://images.unsplash.com/photo-1601050690597-96b52d39b6d2",
@@ -99,11 +97,23 @@ const AboutUs = () => {
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "30px" }}>
           {team.map((member, i) => (
             <div key={i} style={{ width: "260px", padding: "20px", borderRadius: "15px", boxShadow: "0 4px 10px rgba(0,0,0,0.1)" }}>
-              <img
-                src={member.img}
-                alt={member.name}
-                style={{ width: "120px", height: "120px", borderRadius: "50%" }}
-              />
+              <div
+                style={{
+                  width: "120px",
+                  height: "120px",
+                  borderRadius: "50%",
+                  backgroundColor: "#e67e22",
+                  color: "white",
+                  fontSize: "48px",
+                  fontWeight: "bold",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  margin: "0 auto",
+                }}
+              >
+                {member.name.split(" ")[1][0]}
+              </div>
               <h3 style={{ color: "#e67e22" }}>{member.name}</h3>
               <p><strong>{member.role}</strong></p>
               <p>{member.desc}</p>
@@ -122,7 +132,7 @@ const AboutUs = () => {
         }}
       >
         <h2>Ready to Start Your Cooking Journey?</h2>
-        <p>Join thousands of users who discover new recipes every day.</p>
+        <p>Join CookNest and discover new recipes every day.</p>
 
         <Link
           href="/register"
