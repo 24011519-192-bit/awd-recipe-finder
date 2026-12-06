@@ -44,7 +44,7 @@ function Header() {
   return (
     <header className="header">
       <div className="logo">
-        <Link href="/">RecipeFinder</Link>
+        <Link href="/">CookNest</Link>
       </div>
 
       <nav className={`nav ${menuOpen ? "open" : ""}`}>
