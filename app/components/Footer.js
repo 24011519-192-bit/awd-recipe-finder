@@ -6,7 +6,7 @@ function Footer() {
       <div className="footer-container">
         {/* Brand Info */}
         <div className="footer-section brand">
-          <h2>RecipeFinder</h2>
+          <h2>CookNest</h2>
           <p>
             Discover and cook delicious recipes from around the world.
             Eat smart, live better, and enjoy every meal.
@@ -38,7 +38,7 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>© {new Date().getFullYear()} RecipeFinder. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} CookNest. All rights reserved.</p>
       </div>
     </footer>
   );
