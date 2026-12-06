@@ -9,7 +9,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
-  background: linear-gradient(70deg, #e1387c, #e66e66);
+  background: linear-gradient(70deg, #e67e22, #f4a259);
   color: white;
   position: sticky;
   top: 0;
@@ -71,7 +71,7 @@
 
 .logout-btn-header:hover {
   background: white;
-  color: #e1387c;
+  color: #e67e22;
 }
 
 .login-btn-header {
@@ -90,7 +90,7 @@
 
 .login-btn-header:hover {
   background: white;
-  color: #e1387c;
+  color: #e67e22;
 }
 
 @media (max-width: 768px) {
@@ -339,7 +339,7 @@ body.dark .card-content p {
 
 /* FOOTER STYLING */
 .footer {
-  background: linear-gradient(70deg, #e1387c, #e66e66);
+  background: linear-gradient(70deg, #e67e22, #f4a259);
   color: white;
   padding: 3rem 1rem 1rem;
   margin-top: 3rem;
@@ -490,7 +490,7 @@ body.dark .footer-section ul li a:hover {
 /* ===== AUTH PAGES (LOGIN & REGISTER) ===== */
 .auth-page-wrapper {
   min-height: calc(100vh - 200px);
-  background: linear-gradient(135deg, #e1387c 0%, #e66e66 100%);
+  background: linear-gradient(135deg, #e67e22 0%, #f4a259 100%);
   padding: 2rem 1rem;
 }
 
@@ -530,7 +530,7 @@ body.dark .footer-section ul li a:hover {
 
 .auth-header h2 {
   font-size: 2rem;
-  color: #e1387c;
+  color: #e67e22;
   margin-bottom: 0.5rem;
   font-weight: 700;
 }
@@ -570,7 +570,7 @@ body.dark .footer-section ul li a:hover {
 
 .form-group input:focus {
   outline: none;
-  border-color: #e1387c;
+  border-color: #e67e22;
   box-shadow: 0 0 0 3px rgba(225, 56, 124, 0.1);
 }
 
@@ -586,7 +586,7 @@ body.dark .footer-section ul li a:hover {
 .auth-submit-btn {
   width: 100%;
   padding: 0.875rem;
-  background: linear-gradient(135deg, #e1387c 0%, #e66e66 100%);
+  background: linear-gradient(135deg, #e67e22 0%, #f4a259 100%);
   color: white;
   border: none;
   border-radius: 8px;
@@ -620,14 +620,14 @@ body.dark .footer-section ul li a:hover {
 }
 
 .auth-link {
-  color: #e1387c;
+  color: #e67e22;
   text-decoration: none;
   font-weight: 600;
   transition: color 0.3s ease;
 }
 
 .auth-link:hover {
-  color: #e66e66;
+  color: #f4a259;
   text-decoration: underline;
 }
 
@@ -641,7 +641,7 @@ body.dark .footer-section ul li a:hover {
 }
 
 .dashboard-welcome {
-  background: linear-gradient(135deg, #e1387c 0%, #e66e66 100%);
+  background: linear-gradient(135deg, #e67e22 0%, #f4a259 100%);
   color: white;
   padding: 2rem;
   border-radius: 16px;
@@ -679,7 +679,7 @@ body.dark .footer-section ul li a:hover {
 
 .logout-btn:hover {
   background-color: white;
-  color: #e1387c;
+  color: #e67e22;
   transform: translateY(-2px);
 }
 
@@ -741,11 +741,11 @@ body.dark .footer-section ul li a:hover {
 
 .tab-btn:hover {
   background-color: #f5f5f5;
-  color: #e1387c;
+  color: #e67e22;
 }
 
 .tab-btn.active {
-  color: #e1387c;
+  color: #e67e22;
   background-color: white;
 }
 
@@ -756,7 +756,7 @@ body.dark .footer-section ul li a:hover {
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(135deg, #e1387c 0%, #e66e66 100%);
+  background: linear-gradient(135deg, #e67e22 0%, #f4a259 100%);
 }
 
 .tab-content {
@@ -784,7 +784,7 @@ body.dark .footer-section ul li a:hover {
 
 /* Buttons */
 .btn-primary {
-  background: linear-gradient(135deg, #e1387c 0%, #e66e66 100%);
+  background: linear-gradient(135deg, #e67e22 0%, #f4a259 100%);
   color: white;
   border: none;
   padding: 0.75rem 1.5rem;
@@ -928,7 +928,7 @@ body.dark .footer-section ul li a:hover {
 .create-recipe-form input:focus,
 .create-recipe-form textarea:focus {
   outline: none;
-  border-color: #e1387c;
+  border-color: #e67e22;
   box-shadow: 0 0 0 3px rgba(225, 56, 124, 0.1);
 }
 
@@ -966,7 +966,7 @@ body.dark .footer-section ul li a:hover {
 
 .search-bar input:focus {
   outline: none;
-  border-color: #e1387c;
+  border-color: #e67e22;
   box-shadow: 0 0 0 3px rgba(225, 56, 124, 0.1);
 }
 
@@ -1024,7 +1024,7 @@ body.dark .footer-section ul li a:hover {
 
 .badge {
   display: inline-block;
-  background: linear-gradient(135deg, #e1387c 0%, #e66e66 100%);
+  background: linear-gradient(135deg, #e67e22 0%, #f4a259 100%);
   color: white;
   padding: 0.25rem 0.75rem;
   border-radius: 20px;
@@ -1205,7 +1205,7 @@ body.dark .footer-section ul li a:hover {
 
 .youtube-link {
   display: inline-block;
-  color: #e1387c;
+  color: #e67e22;
   text-decoration: none;
   font-weight: 600;
   margin-top: 0.5rem;
@@ -1213,7 +1213,7 @@ body.dark .footer-section ul li a:hover {
 }
 
 .youtube-link:hover {
-  color: #e66e66;
+  color: #f4a259;
   text-decoration: underline;
 }
 
@@ -1221,7 +1221,7 @@ body.dark .footer-section ul li a:hover {
 
 /* Stats Section */
 .stats-section {
-  background: linear-gradient(135deg, #e1387c 0%, #e66e66 100%);
+  background: linear-gradient(135deg, #e67e22 0%, #f4a259 100%);
   padding: 3rem 1rem;
   margin: 2rem 0;
 }
@@ -1363,7 +1363,7 @@ body.dark .footer-section ul li a:hover {
 
 /* CTA Section */
 .cta-section {
-  background: linear-gradient(135deg, #e1387c 0%, #e66e66 100%);
+  background: linear-gradient(135deg, #e67e22 0%, #f4a259 100%);
   padding: 4rem 1rem;
   margin: 3rem 0;
   text-align: center;
@@ -1406,7 +1406,7 @@ body.dark .footer-section ul li a:hover {
 
 .cta-buttons .btn-primary {
   background: white;
-  color: #e1387c;
+  color: #e67e22;
 }
 
 .cta-buttons .btn-primary:hover {
@@ -1422,7 +1422,7 @@ body.dark .footer-section ul li a:hover {
 
 .cta-buttons .btn-secondary:hover {
   background: white;
-  color: #e1387c;
+  color: #e67e22;
 }
 
 /* services page */
@@ -1561,13 +1561,5 @@ body.dark .footer-section ul li a:hover {
   .card-actions button {
     width: 100%;
   }
-
-
-
-
-
-
-
-
 
 
