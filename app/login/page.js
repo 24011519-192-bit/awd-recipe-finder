@@ -56,7 +56,7 @@ export default function LoginPage() {
         <div className="auth-box">
           <div className="auth-header">
             <h2>Welcome Back!</h2>
-            <p>Login to Recipe Finder</p>
+            <p>Login to CookNest</p>
           </div>
           <form onSubmit={handleSubmit} className="auth-form">
             <div className="form-group">

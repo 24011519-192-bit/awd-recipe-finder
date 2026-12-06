@@ -1,7 +1,7 @@
 "use client"; // Required if using Next.js 13+ app router with client-side hooks
 
 import { useState } from "react";
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
 // import "../styles/App.css"; // Adjust path if needed
 
@@ -14,7 +14,7 @@ export default function Register() {
   });
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
-//   const router = useRouter();
+  const router = useRouter();
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -74,7 +74,7 @@ export default function Register() {
         <div className="auth-box">
           <div className="auth-header">
             <h2>Create an Account</h2>
-            <p>Join Recipe Finder today</p>
+            <p>Join CookNest today</p>
           </div>
           <form onSubmit={handleSubmit} className="auth-form">
             <div className="form-group">
