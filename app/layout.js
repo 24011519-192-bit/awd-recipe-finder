@@ -3,8 +3,8 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 
 export const metadata = {
-  title: "RecipeFinder",
-  description: "Discover delicious recipes from around the world",
+  title: "CookNest",
+  description: "Discover delicious recipes from around the world with CookNest",
 };
 
 export default function RootLayout({ children }) {
