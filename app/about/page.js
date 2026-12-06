@@ -74,7 +74,7 @@ const AboutUs = () => {
               desc: "We show tasty recipes instantly.",
             },
             {
-              img: "https://images.unsplash.com/photo-1601050690597-96b52d39b6d2",
+              img: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38",
               title: "3️⃣ Cook & Enjoy!",
               desc: "Follow easy step-by-step instructions.",
             },

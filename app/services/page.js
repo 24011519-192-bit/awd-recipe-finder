@@ -17,32 +17,20 @@ export default function ServicesPage() {
     {
       title: "Nutrition Insights",
       desc: "Understand the calories and nutrients in every recipe you make — perfect for healthy eating goals.",
-      img: "https://images.unsplash.com/photo-1556911073-52527ac437f5?auto=format&fit=crop&w=800&q=80",
+      img: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
     },
   ];
 
   const team = [
-    {
-      name: "Sarah Khan",
-      role: "Founder & Recipe Curator",
-      img: "https://randomuser.me/api/portraits/women/44.jpg",
-    },
-    {
-      name: "Ali Raza",
-      role: "Lead Developer",
-      img: "https://randomuser.me/api/portraits/men/46.jpg",
-    },
-    {
-      name: "Maria Ahmed",
-      role: "Nutrition Expert",
-      img: "https://randomuser.me/api/portraits/women/68.jpg",
-    },
+    { name: "Muhammad Hassam", role: "Developer" },
+    { name: "Muhammad Talha", role: "Developer" },
+    { name: "Muhammad Daud", role: "Developer" },
   ];
 
   const recipes = [
     "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
-    "https://images.unsplash.com/photo-1601050690597-96b52d39b6d2",
-    "https://images.unsplash.com/photo-1603052875698-5ef2e49d5fbb",
+    "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38",
+    "https://images.unsplash.com/photo-1546069901-ba9599a7e63c",
   ];
 
   return (
@@ -89,17 +77,23 @@ export default function ServicesPage() {
               boxShadow: "0 4px 10px rgba(0,0,0,0.1)",
             }}
           >
-            <img
-              src={member.img}
-              alt={member.name}
+            <div
               style={{
                 width: "100px",
                 height: "100px",
                 borderRadius: "50%",
-                objectFit: "cover",
-                marginBottom: "10px",
+                backgroundColor: "#e67e22",
+                color: "white",
+                fontSize: "40px",
+                fontWeight: "bold",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                margin: "0 auto 10px",
               }}
-            />
+            >
+              {member.name.split(" ")[1][0]}
+            </div>
             <h4 style={{ color: "#e67e22" }}>{member.name}</h4>
             <p style={{ color: "#555" }}>{member.role}</p>
           </div>
